@@ -1,4 +1,4 @@
-# 3 A First Look at Interpretation | Первое знакомство с интерпретацией {#firstinterp}
+# 3 A First Look at Interpretation | Первое знакомство с интерпретацией
 
 http://cs.brown.edu/courses/cs173/2012/book/first-interp.html
 
