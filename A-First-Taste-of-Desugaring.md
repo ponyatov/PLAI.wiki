@@ -117,3 +117,20 @@ another one and recursively calling `desugar` is a common pattern in desugaring
 tools; it is called a **macro** (specifically, the “macro” here is this
 definition of uminusS).
 
+However, there are two problems with the definition above:
+
+1. The first is that the recursion is generative, which forces us to take extra care.
+We might be tempted to fix this by using a different rewrite:
+```
+[uminusS (e) (bminusS (numS 0) (desugar e))]
+```
+which does indeed eliminate the generativity.
+
+> Do Now!
+
+> Unfortunately, this desugaring transformation won’t work at all! Do you see why? If you don’t, try to run it.
+
+2. The second is that we are implicitly depending on exactly what `bminusS` means; if its meaning changes, so will that of `uminusS`, even if we don’t want it to. In contrast, defining a functional abstraction that consumes two terms and generates one representing the addition of the first to -1 times the second, and using this to define the desugaring of both `uminusS` and `bminusS`, is a little more fault-tolerant.<br>You might say that the meaning of subtraction is never going to change, so why bother? Yes and no. Yes, it’s meaning is unlikely to change; but no, its implementation might. For instance, the developer may decide to log all uses of binary subtraction. In the macro expansion, all uses of unary negation would also get logged, but they would not in the second expansion.
+
+
+
