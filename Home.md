@@ -6,7 +6,7 @@
 
 <hr>
 
-* 1 [[Introduction | Введение]]
-* 2 [[Everything (We Will Say) About Parsing | Все (что мы будем говорить) о парсинге]]
-* 3 [[A First Look at Interpretation | Первое знакомство с интерпретацией]]
+* 1 [[Introduction / Введение]]
+* 2 [[Everything (We Will Say) About Parsing / Все (что мы будем говорить) о парсинге]]
+* 3 [[A First Look at Interpretation / Первое знакомство с интерпретацией]]
 * 4 [[A First Taste of Desugaring]]
